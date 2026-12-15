@@ -124,6 +124,8 @@ Separate design discovery from implementation. Preserve open questions as open q
 
 Spend the creative lead's reasoning budget on hard design judgments, synthesis, criticism and novel problems. Delegate routine research, asset inventory, mechanical verification, issue drafting and other well-bounded tasks where appropriate. Review delegated work in proportion to its consequences. Do not turn delegation into a bureaucracy that costs more than the task.
 
+For gameplay recordings and cross-agent visual evidence, use the [video evidence handoff skill](.agents/skills/video-evidence/SKILL.md). It documents the small Base64 JPEG workflow used to work around Codex retrieval and binary GitHub write limitations.
+
 ## 11. Starting a successor designer session
 
 Read this document, the current canonical design documents, active chapter issues, and the latest builder and human playtest feedback. Recover the state of the game before proposing a new direction. Identify which decisions are settled, which are hypotheses, and which need review. Use the current build as evidence when access is possible.
