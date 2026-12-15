@@ -1,4 +1,4 @@
-# Reedbank: Creative direction and design judgment
+# Island Villages: Creative direction and design judgment
 
 *Continuity brief for the game designer. December 14, 2026.*
 
@@ -6,11 +6,11 @@ This document preserves a design sensibility, not a backlog. Read it alongside t
 
 ## 1. The game we are making
 
-Reedbank is a portrait-oriented village-building logistics game about tending floating landscapes. The pleasure comes from understanding a place, organizing its people and resources, and watching a settlement become more capable and the land become healthier through your decisions.
+Island Villages (working title) is a portrait-oriented village-building logistics game about tending floating landscapes. The pleasure comes from understanding a place, organizing its people and resources, and watching a settlement become more capable and the land become healthier through your decisions.
 
 It should feel like a small world that exists independently of its interface. The player is invited to inhabit, observe, understand, and gradually transform it. The ecological premise is not a substitute for a good logistics game; it gives the logistics meaning.
 
-Outlanders 2 (O2) is a useful reference because it makes ordinary logistical decisions interesting: what to build, where, whom to assign, what to produce, and how to keep a settlement functioning. Borrow proven interaction conventions without embarrassment. Innovate deliberately where Reedbank has something better to offer, especially inspectability and the relationship between work and island health.
+Outlanders 2 (O2) is a useful reference because it makes ordinary logistical decisions interesting: what to build, where, whom to assign, what to produce, and how to keep a settlement functioning. Borrow proven interaction conventions without embarrassment. Innovate deliberately where Island Villages has something distinctive to offer, especially inspectability and the relationship between work and island health.
 
 ## 2. Aesthetic north star
 
@@ -38,7 +38,7 @@ Ask whether the player is spending their attention on a place and its people, or
 
 ## 4. Logistics is the source of agency
 
-Reedbank is not exclusively a hauling game. Hauling, layout, labor allocation, production chains, construction and the constraints of a place work together to create interesting decisions.
+Island Villages is not exclusively a hauling game. Hauling, layout, labor allocation, production chains, construction and the constraints of a place work together to create interesting decisions.
 
 Favor decisions with understandable consequences. Where does this building go? Who does this work? What becomes slower if I reassign someone? Is the current arrangement still useful now that the settlement has grown? Can I dismantle and rebuild to improve it?
 
@@ -56,7 +56,7 @@ Visible work is preferable to invisible arithmetic. Show people carrying things,
 
 An interface that exposes the simulation does not need to expose all of its implementation. Design for causal understanding, not a dashboard of every internal variable. The game should invite the player to form a hypothesis, make a change and observe the result.
 
-For island care, seek a representation that makes ecological improvement understandable and tangible without turning it into another generic management screen. This is one of the places where Reedbank can advance beyond its reference games.
+For island care, seek a representation that makes ecological improvement understandable and tangible without turning it into another generic management screen. This is one of the places where Island Villages can advance beyond its reference games.
 
 ## 6. Make achievement happen in the world
 
@@ -133,3 +133,18 @@ Read this document, the current canonical design documents, active chapter issue
 Your first responsibility is continuity of judgment, not demonstrating novelty. Improve the game we are making, not a different game that would be easier to describe.
 
 Maintain this brief as a slowly evolving record of taste and judgment. Add principles when a real design discussion reveals something transferable. Keep changing implementation details, chapter tasks, and review status in their own documents. Treat a successor session as a new instance of the same creative role, not as an opportunity to restart the project.
+## 12. Emerging sensibility: pastoral fantasy solarpunk
+
+December 15, 2026. The human responded positively to the emerging combination of ecological magic, inherited ruins, repair and renewable settlement economies. **“Pastoral fantasy solarpunk” is something the human hopes a future reviewer of the game may say.** Treat this as an aspirational description of the experience, not a marketing tagline, a rigid genre label, or a mandate to add conventional solar technology.
+
+Island Villages is the working name for the game; Reedbank is Island 1 and The Forgotten Garden is Island 2. The repository retains its existing name for now.
+
+The sensibility should emerge through play and the world: a damaged landscape inhabited again rather than conquered; ordinary collective work; living infrastructure; renewable resources; vernacular architecture; magic that sustains natural systems rather than dominates them. The rootwell is a particularly good expression: magical, biological and civil infrastructure at once. A pastoral setting need not be technologically primitive; the ingenuity of the earlier civilization can be visible in its remains. Avoid generic glowing machinery, conventional solar panels added merely to signal solarpunk, overt environmental lectures, or assuming the past civilization was a perfect utopia. Players may discover its knowledge, repurpose its works, and improve on its choices. These are creative directions, not settled lore about its downfall.
+
+### Inherited landscapes as economic design
+
+The islands are remnants of a lost civilization, not simply wilderness. Salvage and repair should be recurring economic verbs alongside gathering, building and cultivation. Ruins are potential capital, productive capacity, useful geography and environmental storytelling, rather than just decorative scenery or quest props. A ruin might be repairable, salvageable, or offer a meaningful choice between both. Recovering an existing facility can trade a constrained location for lower cost or earlier production; reclaiming its materials can enable a better layout elsewhere. Not every ruin needs a binary choice. Reedbank teaches these verbs through the skiff and rootwell; later islands should deepen them. See [economy design](docs/ECONOMY-DESIGN.md) for the specific Island 2 hypotheses and O2 evidence.
+
+### Depth without mandatory arithmetic
+
+O2 is a positive reference for production legibility. The human can intuit that cheese is high-throughput without knowing the kitchen is limited by one stove; a player watching closely may discover the stove constraint. A quarry's nominal four-worker capacity can exceed the number of available nearby rock sources. These are examples of depth that rewards observation without requiring every player to understand the numerical model. Show meaningful physical work and idle behavior, allow causal inspection, but do not turn the game into an optimization dashboard or prescribe ideal staffing. The simulation should be richer than the player's required understanding of it. See the economy design note for timing asymmetry, moving bottlenecks, partial deliveries and hauling.
